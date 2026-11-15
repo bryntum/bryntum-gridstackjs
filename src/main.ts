@@ -1,10 +1,10 @@
 import 'gridstack/dist/gridstack.min.css';
 import { GridStack } from 'gridstack';
 import './style.css';
-import { Gantt, ProjectModel, TaskModel } from '@bryntum/gantt-thin';
-import { TreeGrid } from '@bryntum/grid-thin';
-import { TaskBoard } from '@bryntum/taskboard-thin';
-import type { Model, Store } from '@bryntum/core-thin';
+import { Gantt, ProjectModel, TaskModel } from '@bryntum/gantt-enterprise';
+import { TreeGrid } from '@bryntum/grid-enterprise';
+import { TaskBoard } from '@bryntum/taskboard-enterprise';
+import type { Model, Store } from '@bryntum/core-enterprise';
 
 // Bryntum component configurations
 import { getGanttConfig , getTaskBoardConfig, getGridConfig } from './bryntumConfig';

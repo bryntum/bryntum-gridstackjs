@@ -1,7 +1,7 @@
-import { ProjectModel, TaskModel, type GanttConfig } from '@bryntum/gantt-thin';
-import type { TreeGridConfig } from '@bryntum/grid-thin';
-import type { TaskBoardConfig } from '@bryntum/taskboard-thin';
-import { DateHelper, Model } from '@bryntum/core-thin';
+import { ProjectModel, TaskModel, type GanttConfig } from '@bryntum/gantt-enterprise';
+import type { TreeGridConfig } from '@bryntum/grid-enterprise';
+import type { TaskBoardConfig } from '@bryntum/taskboard-enterprise';
+import { DateHelper, Model } from '@bryntum/core-enterprise';
 
 // Type alias for taskboard column
 type TaskBoardColumnInfo = { color: string; text: string };
