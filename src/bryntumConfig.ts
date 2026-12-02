@@ -157,6 +157,7 @@ export function getTaskBoardConfig(project: ProjectModel): Partial<TaskBoardConf
             progress : { type : 'progress', max : 100, field : 'percentDone' }
         },
 
+        // The assertion allows taskKeyDown, which fires but is missing from the TaskBoard types
         listeners : {
             // Open Gantt's task editor on double-click or Enter key
             taskDblClick(this: TaskBoardWithGantt, { taskRecord }: { taskRecord: Model }) {
@@ -175,7 +176,7 @@ export function getTaskBoardConfig(project: ProjectModel): Partial<TaskBoardConf
                     });
                 }
             }
-        }
+        } as TaskBoardConfig['listeners']
     };
 }
 

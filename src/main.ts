@@ -79,9 +79,9 @@ const project = new ProjectModel({
         fields    : ['status', 'weight'],
         listeners : {
             // Change percentDone when changing status
-            update({ record, changes }: { source: Store, record: Model, changes: Record<string, unknown> }) {
+            update({ record, changes }: { source: Store, record: Model, changes: object }) {
                 const task = record as TaskModel & { status: string };
-                if (changes.status) {
+                if ('status' in changes) {
                     switch (task.status) {
                         case 'todo':
                             task.percentDone = 0;
@@ -116,7 +116,7 @@ window.addEventListener('load', () => {
     taskBoard.gantt = gantt;
 
     // Create Grid showing all tasks
-    const grid = new TreeGrid(getGridConfig(project));
+    new TreeGrid(getGridConfig(project));
 
     // Load data after all components are ready
     project.load();
