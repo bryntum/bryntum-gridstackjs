@@ -1,10 +1,10 @@
 import 'gridstack/dist/gridstack.min.css';
 import { GridStack } from 'gridstack';
 import './style.css';
-import { Gantt, ProjectModel, TaskModel } from '@bryntum/gantt-thin';
-import { TreeGrid } from '@bryntum/grid-thin';
-import { TaskBoard } from '@bryntum/taskboard-thin';
-import type { Model, Store } from '@bryntum/core-thin';
+import { Gantt, ProjectModel, TaskModel } from '@bryntum/gantt-enterprise';
+import { TreeGrid } from '@bryntum/grid-enterprise';
+import { TaskBoard } from '@bryntum/taskboard-enterprise';
+import type { Model, Store } from '@bryntum/core-enterprise';
 
 // Bryntum component configurations
 import { getGanttConfig , getTaskBoardConfig, getGridConfig } from './bryntumConfig';
@@ -79,9 +79,9 @@ const project = new ProjectModel({
         fields    : ['status', 'weight'],
         listeners : {
             // Change percentDone when changing status
-            update({ record, changes }: { source: Store, record: Model, changes: Record<string, unknown> }) {
+            update({ record, changes }: { source: Store, record: Model, changes: object }) {
                 const task = record as TaskModel & { status: string };
-                if (changes.status) {
+                if ('status' in changes) {
                     switch (task.status) {
                         case 'todo':
                             task.percentDone = 0;
@@ -116,7 +116,7 @@ window.addEventListener('load', () => {
     taskBoard.gantt = gantt;
 
     // Create Grid showing all tasks
-    const grid = new TreeGrid(getGridConfig(project));
+    new TreeGrid(getGridConfig(project));
 
     // Load data after all components are ready
     project.load();

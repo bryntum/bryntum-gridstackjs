@@ -1,18 +1,17 @@
 /* Fonts */
 @import "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap";
-@import '@bryntum/core-thin/fontawesome/css/fontawesome.css';
-@import '@bryntum/core-thin/fontawesome/css/solid.css';
+@import '@bryntum/core-enterprise/fontawesome/css/fontawesome.css';
+@import '@bryntum/core-enterprise/fontawesome/css/solid.css';
 
 /* Bryntum structural CSS */
-@import '@bryntum/core-thin/core.css';
-@import '@bryntum/grid-thin/grid.css';
-@import '@bryntum/scheduler-thin/scheduler.css';
-@import '@bryntum/schedulerpro-thin/schedulerpro.css';
-@import '@bryntum/gantt-thin/gantt.css';
-@import '@bryntum/taskboard-thin/taskboard.css';
+@import '@bryntum/core-enterprise/core.thin.css';
+@import '@bryntum/grid-enterprise/grid.thin.css';
+@import '@bryntum/scheduler-enterprise/scheduler.thin.css';
+@import '@bryntum/gantt-enterprise/gantt.thin.css';
+@import '@bryntum/taskboard-enterprise/taskboard.thin.css';
 
 /* Bryntum theme */
-@import '@bryntum/core-thin/svalbard-light.css';
+@import '@bryntum/gantt-enterprise/svalbard-light.css';
 
 :root {
   font-family: Poppins, "Open Sans", Helvetica, Arial, sans-serif;
@@ -104,7 +103,7 @@ body {
 
 /* Fill container using flex column layout */
 .b-gantt,
-.b-taskboard,
+.b-task-board,
 .b-grid {
   flex: 1;
   width: 100%;

@@ -10,7 +10,7 @@ Run the following command to install the project dependencies:
 npm install
 ```
 
-⚠️ You need a Bryntum licence to install the Bryntum dependencies. If you don't have one, install the [trial packages](https://bryntum.com/products/gantt/docs/guide/Gantt/integration/javascript/multiple-products).
+The Bryntum packages are on the public npm registry. The Enterprise tier runs as a fully functional trial for 14 days without a license key. [Request a free trial key](https://bryntum.com/download/) to extend the trial to 45 days. If you have a Bryntum license, add your license key as described in the [licensing guide](https://bryntum.com/docs/guide/Core/licensing).
 
 ## Run the development server
 
