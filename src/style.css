@@ -11,7 +11,7 @@
 @import '@bryntum/taskboard-enterprise/taskboard.thin.css';
 
 /* Bryntum theme */
-@import '@bryntum/gantt-enterprise/svalbard-light.css';
+@import '@bryntum/gantt-enterprise/svalbard.css';
 
 :root {
   font-family: Poppins, "Open Sans", Helvetica, Arial, sans-serif;

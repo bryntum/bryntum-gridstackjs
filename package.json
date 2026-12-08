@@ -13,12 +13,12 @@
     "vite": "^7.2.4"
   },
   "dependencies": {
-    "@bryntum/core-enterprise": "8.0.1",
-    "@bryntum/engine-enterprise": "8.0.1",
-    "@bryntum/gantt-enterprise": "8.0.1",
-    "@bryntum/grid-enterprise": "8.0.1",
-    "@bryntum/scheduler-enterprise": "8.0.1",
-    "@bryntum/taskboard-enterprise": "8.0.1",
+    "@bryntum/core-enterprise": "8.0.2",
+    "@bryntum/engine-enterprise": "8.0.2",
+    "@bryntum/gantt-enterprise": "8.0.2",
+    "@bryntum/grid-enterprise": "8.0.2",
+    "@bryntum/scheduler-enterprise": "8.0.2",
+    "@bryntum/taskboard-enterprise": "8.0.2",
     "gridstack": "^12.4.2"
   }
 }
